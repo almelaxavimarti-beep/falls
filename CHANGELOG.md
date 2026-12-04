@@ -22,3 +22,4 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/); v
 - - MIDIs de prueba complejos (07 jazz, 08 trap en formato 0, 09 vals en 3/4 que modula) con sus tests y lo que debe detectar el corrector en cada uno.
 - Decisión 018: Falls en tres capas (producto, investigación e ingeniería visible) y generador de baterías aprendido como línea de investigación.
 - Decisión 019: en inglés lo que se ve desde fuera (README, web, informe); en español la documentación de trabajo.
+- - Instrumentos de batería (`InstrumentoBateria`): 12 instrumentos con su nota de General MIDI y traducción desde las variantes de General MIDI (decisión 005).
