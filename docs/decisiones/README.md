@@ -21,6 +21,8 @@ Cada decisión importante del proyecto tiene un número y un archivo. Las decisi
 | [015](015-donde-vive-la-teoria.md) | Teoría como datos, reglas como código, documentación en el repositorio | Vigente |
 | [016](016-sin-servidor.md) | Sin servidor | Vigente |
 | [017](017-pruebas-de-propiedades-propias.md) | Tests de propiedades con un generador propio (sin jqwik) | Vigente |
+| [018](018-generador-de-baterias-aprendido.md) | Falls en tres capas y generador de baterías aprendido | Vigente |
+| [019](019-idiomas-de-la-documentacion.md) | Inglés hacia fuera, español en la documentación de trabajo | Vigente |
 
 Plantilla para una decisión nueva:
 

@@ -19,3 +19,6 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/); v
 - `EscritorBytes`: escribe números big-endian, textos ASCII y cantidades de longitud variable (lo contrario de `LectorBytes`).
 - Escritor MIDI propio (`EscritorMidiEstandar`): formato 1 a 960 ticks por negra con pista de tempo; escribir y releer da la misma canción (probado también con los 6 MIDIs de prueba).
 - Tests de propiedades con canciones al azar (decisión 017) y arreglo de dos fallos del lector con archivos corruptos: una cabecera o un fin de pista con longitudes imposibles hacían retroceder al lector.
+- - MIDIs de prueba complejos (07 jazz, 08 trap en formato 0, 09 vals en 3/4 que modula) con sus tests y lo que debe detectar el corrector en cada uno.
+- Decisión 018: Falls en tres capas (producto, investigación e ingeniería visible) y generador de baterías aprendido como línea de investigación.
+- Decisión 019: en inglés lo que se ve desde fuera (README, web, informe); en español la documentación de trabajo.
